@@ -2,9 +2,7 @@
 Configuration:  
 
   "xconfig100zero.txt" (Directly from the .txt)  
-
     Line 1: (Respectively)  
-
       int seed_, int election_day_length_hours_, int time_to_vote_mean_,  
       int min_expected_to_simulate_, int max_expected_to_simulate_,  
       int wait_time_that_is_too_long_, int number_of_iterations_  
