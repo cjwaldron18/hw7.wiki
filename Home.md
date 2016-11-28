@@ -21,7 +21,7 @@ Configuration:
 
     void ReadConfiguration(instream){}  
       Takes in the 'config_stream' Scanner.  
-      'config_stream' is using the config file defined by argument 1 in the  
+      'config_stream' is using the config file defined by argument 1 in the
 command line execution.  
       After 'config_stream' opens the configuration file (xconfig100zero.txt),  
 ReadConfiguration() is the first major function call by 'main.cc'  
