@@ -35,7 +35,7 @@
       by OnePct::GetPctNumber().
 
 = OnePct:
-  "xpctfile.txt'
+  "xpctfile.txt" Analysis:
     Example: (Line 1)
       000 XXX00000 19.2 10101 0 235 8 10.1 0 0 0
       000      - pct_number_
@@ -49,3 +49,10 @@
       0        - stat1   /
       0        - stat2 --| These are local variables within OnePct::ReadData()
       0        - stat3   \
+
+  General Functions:
+    ReadData(infile) {}
+      This function sets variables based on the above analysis of the 
+      "xpctfile.txt" file.
+      The local variables stat1, stat2, and stat3 are inserted into
+      'set<int> stations_to_histo_'.
